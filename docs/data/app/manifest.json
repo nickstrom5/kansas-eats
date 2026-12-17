@@ -1,33 +1,33 @@
 {
  "schema": 1,
- "version": "2026-11-06.2",
+ "version": "2026-11-06.3",
  "records_through": "2026-11-06",
- "published": "2026-11-07T05:45:29Z",
+ "published": "2026-12-17T14:23:18Z",
  "min_app_build": 1,
  "files": {
   "detail-kansas": {
-   "path": "detail-kansas-82ebb20d9448.json",
-   "sha256": "82ebb20d944820a63b0d9d0000bd1f14d196465141060bafcec1063365e6fc18",
-   "bytes": 400613,
-   "rows": 5948
+   "path": "detail-kansas-e8139395e5ee.json",
+   "sha256": "e8139395e5ee3ccbda3ed2b47e66d34c8316a2e6bcefb77a58f47a2565b3f297",
+   "bytes": 400576,
+   "rows": 5947
   },
   "places": {
-   "path": "places-2d0178ebb6ce.json",
-   "sha256": "2d0178ebb6ce8547cc4999f19f7d0090b38fadeaa342a7f792009849809075d3",
-   "bytes": 971530,
-   "rows": 6055
+   "path": "places-4110490d4fc4.json",
+   "sha256": "4110490d4fc4cbfcb8464bc87725923212b991c787048952a573abcddc7e4164",
+   "bytes": 971339,
+   "rows": 6054
   }
  },
  "counts": {
-  "places": 6055,
+  "places": 6054,
   "files": 2,
-  "bytes": 1372143,
-  "restaurants": 5711
+  "bytes": 1371915,
+  "restaurants": 5710
  },
  "previous": {
-  "version": "2026-11-06.1",
+  "version": "2026-11-06.2",
   "files": {
-   "detail-kansas": "detail-kansas-57e53ea1eca5.json",
+   "detail-kansas": "detail-kansas-82ebb20d9448.json",
    "places": "places-2d0178ebb6ce.json"
   }
  }

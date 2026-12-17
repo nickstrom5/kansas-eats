@@ -28,6 +28,9 @@ BASE = {1: 600_000, 2: 1_000_000, 3: 2_200_000, 4: 3_500_000}   # typical yearly
 B_FIT = 0.764   # review-volume exponent fit on Chicago's published sales (chi-eats meta.model.b)
 import datetime
 TODAY = datetime.date.today().isoformat()
+# the data's date: a rebuild from unrefetched sources keeps the published one and goes out as a correction (KS_GENERATED=2026-11-06),
+# as in nv-eats and ca-eats
+GENERATED = os.environ.get("KS_GENERATED") or TODAY
 TAX_CUISINE = {
     "pizza_restaurant": "Pizza", "mexican_restaurant": "Mexican", "taco_restaurant": "Mexican", "texmex_restaurant": "Mexican",
     "sandwich_shop": "Sandwiches & Deli", "delicatessen": "Sandwiches & Deli", "bakery": "Bakery & Sweets", "donut_shop": "Bakery & Sweets",
@@ -1749,7 +1752,7 @@ COUNTIES = sorted(o.county.dropna().unique().tolist())
 JUR = {}   # official list -> its number in the app's data
 o["jur_n"] = [JUR.get(F.jur.iat[int(j)], 0) if j == j else 0 for j in o.off]
 SRCS = ["official", "meta", "AllThePlaces", "DAC", "research", "BrightQuery", "Foursquare", "Microsoft"]
-meta_common = {"generated": TODAY, "overture_release": "2026-10-21.0", "inspections_through": INS_THROUGH,
+meta_common = {"generated": GENERATED, "overture_release": "2026-10-21.0", "inspections_through": INS_THROUGH,
                "permits_updated": PERMITS_UPDATED or "", "permits_url": official.MONT_PAGE or "", "inspections_url": official.INSPECTIONS_URL,
                "counties": COUNTIES, "tags": TAGS, "srcs": SRCS, "results": RES, "ins_jur": INSJ}
 
